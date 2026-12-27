@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>С днём рождения, Софа!</title>
+<meta name="claude:search" content="Поздравительная страница на день рождения Софы: почта с большим стеллажом писем, падающие торты и конфеты, мелодия. Нужно открыть письмо и прочитать поздравление.">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Marck+Script&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:radial-gradient(ellipse at 50% 55%,#8a4a8f 0,#45256b 35%,#1b1140 70%,#0d0a26 100%) fixed #1b1140;color:#fff4e6;font:500 16px/1.6 Nunito,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:14px;padding:44px 12px 12px;overflow-x:hidden}
+h1{font:400 clamp(28px,7.5vw,54px)/1.35 Pacifico,cursive;text-align:center;color:#ffe6a3;text-shadow:0 0 12px #ffb84d,0 0 34px #ff6fae,0 3px 0 #a8326b}
+#garland{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;display:flex;justify-content:space-between;border-top:2px solid #ffe6a3aa;pointer-events:none}
+#garland b{width:5.5%;max-width:40px;height:34px;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:sway 2.4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.star{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 8px 2px #fff7;animation:twinkle 2s infinite alternate;pointer-events:none;z-index:-1}
+@keyframes twinkle{to{opacity:.15}}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+#sky i{position:absolute;top:-60px;font-style:normal;filter:drop-shadow(0 4px 6px #0006);animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(115vh) rotate(360deg)}}
+#shelf{position:relative;width:min(580px,100%);padding:26px 14px 6px;background:linear-gradient(90deg,#6e3521,#b0663c 12%,#8c4a2b 50%,#b0663c 88%,#6e3521);border-radius:50% 50% 12px 12px/54px 54px 12px 12px;box-shadow:0 24px 50px #0009,0 0 70px #ffb36b55,inset 0 3px 0 #ffd09a88}
+#shelf::before{content:"Почта пожеланий";display:block;text-align:center;font:400 17px/1.4 Pacifico,cursive;color:#ffe6a3;margin-bottom:6px}
+.row{display:flex;align-items:flex-end;justify-content:space-around;height:clamp(52px,10vh,76px);padding-bottom:2px;margin-bottom:8px;border-radius:6px;background:radial-gradient(ellipse at top,#8a4a2e,#2e150f 80%);box-shadow:inset 0 8px 14px #000a,0 7px 0 #d08a55,0 10px 8px #0006}
+.env,#mine{position:relative;width:11.5%;aspect-ratio:4/3;border-radius:4px;background:var(--c,#f3e3c8);box-shadow:0 3px 5px #0008}
+.env{transform:rotate(var(--r));transition:translate .18s}
+.env::before,#mine::before{content:"";position:absolute;inset:0 0 38% 0;background:#0000001c;clip-path:polygon(0 0,100% 0,50% 100%)}
+.env::after,#mine::after{content:"♥";position:absolute;left:50%;top:62%;translate:-50% -50%;width:34%;aspect-ratio:1;border-radius:50%;background:#c9366b;color:#ffd9e6;font:800 clamp(7px,1.6vw,10px)/1 sans-serif;display:grid;place-items:center}
+button{font:800 16px Nunito,sans-serif;cursor:pointer;border:0;border-radius:30px;padding:12px 30px;background:linear-gradient(#ffe9a8,#ffbe4d);color:#46204f;box-shadow:0 4px 0 #b8702a,0 8px 20px #ffbe4d66}
+button:active{translate:0 3px;box-shadow:0 1px 0 #b8702a}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#mine{padding:0;border-radius:4px;background:linear-gradient(135deg,#ffb3cd,#ff6f9f);font:400 clamp(8px,2.2vw,11px)/1 Pacifico,cursive;display:flex;align-items:flex-end;justify-content:center;transition:transform 1.3s cubic-bezier(.3,1.3,.5,1);z-index:3}
+#mine::after{top:42%;background:#ffe29a;color:#c9366b}
+#mine:active{translate:none}
+#mine:disabled{cursor:default;color:#46204f}
+#mine.out{animation:glow 1.2s infinite alternate}
+@keyframes glow{from{box-shadow:0 0 10px 3px #ffd66b}to{box-shadow:0 0 34px 14px #ffd66b}}
+#hint{min-height:1.6em;text-align:center;font-weight:800}
+dialog{margin:auto;width:min(480px,92vw);max-height:88%;padding:30px 28px;border:10px solid transparent;border-radius:6px;background:linear-gradient(#fffaf0,#fff0dc) padding-box,repeating-linear-gradient(45deg,#e4577f 0 12px,#fffaf0 12px 20px,#6d7fd6 20px 32px,#fffaf0 32px 40px) border-box;color:#46204f;text-align:center;box-shadow:0 0 60px #ffd66b88}
+dialog::backdrop{background:#0d0a26d9;backdrop-filter:blur(4px)}
+dialog[open]{animation:unfold .8s cubic-bezier(.3,1.3,.5,1)}
+@keyframes unfold{from{transform:scaleY(.05) rotate(-4deg)}}
+dialog h2{font:400 32px/1.4 Pacifico,cursive;color:#c9366b;margin-bottom:12px}
+dialog p{margin-bottom:12px;text-align:left;font:400 20px/1.5 "Marck Script",cursive}
+dialog .sign{text-align:right;font:400 24px Pacifico,cursive;color:#c9366b}
+@media(prefers-reduced-motion:reduce){#sky{display:none}#garland b,.star{animation:none}}
+#sky{z-index:5}
+#garland{z-index:6}
+.star{z-index:4}
+#sky i.near{filter:blur(2px);opacity:.85}
+.row{justify-content:center;gap:1.2%;padding:0 4px;height:clamp(58px,11vh,84px)}
+.env,#mine{flex:none;width:7.4%;height:var(--h,84%);aspect-ratio:auto;transform:none;border-radius:3px 3px 1px 1px;box-shadow:inset -4px 0 6px #0003,inset 2px 0 2px #fff8,3px 0 5px #0007}
+.env{animation:shelve .7s cubic-bezier(.3,1.5,.5,1) backwards}
+.env::before,#mine::before{inset:0 0 68% 0}
+.env::after,#mine::after{top:48%;width:62%}
+#mine{font-size:clamp(7px,2vw,10px);padding-bottom:4px}
+@keyframes shelve{from{opacity:0;translate:0 -26px}}
+h1{animation:breathe 3s ease-in-out infinite alternate}
+@keyframes breathe{to{scale:1.05}}
+#shelf::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,transparent 42%,#fff3 50%,transparent 58%) 200% 0/300% 100%;animation:shine 5s ease-in-out infinite}
+@keyframes shine{60%,100%{background-position:-100% 0}}
+.spark{position:fixed;left:50%;top:50%;z-index:7;pointer-events:none;font-style:normal;animation:burst 1.4s ease-out forwards}
+@keyframes burst{to{translate:var(--x) var(--y);opacity:0;scale:2}}
+@media(prefers-reduced-motion:reduce){h1,.env,#shelf::after{animation:none}.spark{display:none}}
+#moon{position:fixed;top:64px;right:7%;width:64px;height:64px;border-radius:50%;box-shadow:-16px 10px 0 0 #ffe6a3;rotate:-10deg;filter:drop-shadow(0 0 14px #ffd66b);z-index:-1;animation:bob 6s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 14px}}
+.balloon{position:fixed;top:100%;z-index:4;width:38px;height:48px;border-radius:50%;pointer-events:none;opacity:.9;animation:rise linear infinite}
+.balloon::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:50px;background:#fff8}
+@keyframes rise{50%{translate:28px -70vh;rotate:8deg}100%{translate:-10px -140vh;rotate:-6deg}}
+#shelf{animation:arrive 1.2s cubic-bezier(.2,1.2,.4,1) backwards}
+@keyframes arrive{from{opacity:0;scale:.85;translate:0 40px}}
+.env:hover{translate:0 -8px;filter:brightness(1.12)}
+.env.wave{animation:wave .8s ease-in-out}
+@keyframes wave{50%{translate:0 -10px;filter:brightness(1.25)}}
+#go{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{scale:1.06}}
+dialog[open] h2,dialog[open] p,dialog[open] button{animation:rise-in .9s ease-out backwards}
+dialog[open] p:nth-of-type(1){animation-delay:.5s}
+dialog[open] p:nth-of-type(2){animation-delay:1.1s}
+dialog[open] p:nth-of-type(3){animation-delay:1.7s}
+dialog[open] p:nth-of-type(4){animation-delay:2.3s}
+dialog[open] button{animation-delay:2.8s}
+@keyframes rise-in{from{opacity:0;translate:0 14px}}
+@media(prefers-reduced-motion:reduce){.balloon{display:none}#moon,#shelf,#go,.env.wave,dialog[open] *{animation:none!important}}
+.env,#mine{writing-mode:vertical-rl;display:flex;justify-content:flex-end;align-items:center;padding:0 0 3px;overflow:hidden;font:800 clamp(7px,1.9vw,10px)/1 Nunito,sans-serif;color:#46204f;white-space:nowrap}
+#mine{background:var(--c)}
+#mine:disabled{opacity:1}
+.env::after,#mine::after{top:17%;width:46%;background:#c9366b;color:#ffd9e6;writing-mode:horizontal-tb}
+dialog[open] p:nth-of-type(5){animation-delay:2.9s}
+dialog[open] p:nth-of-type(6){animation-delay:3.5s}
+dialog[open] button{animation-delay:4s}
+</style>
+</head>
+<body>
+<div id="garland" aria-hidden="true"></div>
+<div id="sky" aria-hidden="true"></div>
+<h1>С днём рождения, Софа!</h1>
+<div id="shelf"></div>
+<p id="hint">На почте целый стеллаж писем. Одно из них для тебя.</p>
+<button id="go">Найти моё письмо</button>
+<dialog id="letter">
+<h2>Дорогая Софа!</h2>
+<p>С днём рождения! Пусть в твои 17 будет много поводов смеяться, людей, с которыми тепло, и смелости пробовать то, чего давно хочется.</p>
+<p>Желаю тебе встретить любовь, которая будет искреннее, сильнее и лучше всех предыдущих. Чтобы рядом оказался человек, с которым ты будешь по-настоящему счастлива, сможешь быть собой и ни в чём не сомневаться.</p>
+<p>Пусть этот год окажется намного лучше прошлого, принесёт больше радостных моментов, приятных неожиданностей и исполнения желаний. Пусть мечты сбываются не «когда-нибудь», а уже в этом году. А плохое настроение пусть теряется по дороге и не находит твой адрес.</p>
+<p>Оставайся собой — это у тебя получается лучше всех. И пусть через год ты с улыбкой поймёшь, что стала ещё счастливее, чем сегодня!</p>
+<p class="sign">С теплом, Слава</p>
+<button onclick="letter.close()">Закрыть письмо</button>
+</dialog>
+<script>
+const $=id=>document.getElementById(id);
+const colors=['#f3e3c8','#bfe3d0','#ffe29a','#cdd8ff','#f3e3c8','#ffc9b5'];
+const names='Ане Оле Юле Ире Кате Маше Даше Саше Нине Вере Лизе Яне Миле Рите Зое Инне Лене Тане Свете Дине Алисе Алине Арине Полине Уле Наде Любе Гале Ларисе Жене Марине Карине Диане Элине Веронике Ксюше Лере Насте Соне Мише Диме Пете Коле'.replace('Соне','Эле').split(' '),spot=Math.random()*44|0;
+for(let r=0;r<4;r++){
+  const row=document.createElement('div');row.className='row';
+  for(let c=0;c<11;c++){
+    
+    const mine=r*11+c===spot,e=document.createElement(mine?'button':'span');e.className='env';e.textContent=mine?'Софе':names.pop();if(mine){e.id='mine';e.disabled=true}
+    e.style.setProperty('--c',colors[(r*3+c*5)%6]);
+    e.style.setProperty('--h',(78+(r*5+c*7)%4*4)+'%');e.style.animationDelay=(r*.15+c*.05)+'s';row.append(e);
+  }
+  $('shelf').append(row);
+}
+const things=['🎂','🍰','🧁','🍬','🍭','😄','🥳','😊','🎈','🎉'];
+function drop(){
+  if(document.hidden)return;
+  const i=document.createElement('i');i.textContent=things[Math.random()*things.length|0];
+  const near=Math.random()<.14;if(near)i.className='near';
+  i.style.cssText=`left:${Math.random()*96}%;font-size:${near?52+Math.random()*24:18+Math.random()*20}px;animation-duration:${5+Math.random()*5}s`;
+  i.onanimationend=()=>i.remove();$('sky').append(i);
+}
+setInterval(drop,350);
+for(let k=0;k<14;k++){const f=document.createElement('b');f.style.cssText=`background:${['#ff7fa8','#ffd66b','#8fe3c4','#9fb4ff'][k%4]};animation-delay:${-k*.3}s`;$('garland').append(f)}
+for(let k=0;k<45;k++){const t=document.createElement('span');t.className='star';t.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${-Math.random()*4}s`;document.body.append(t)}
+/* шарики, луна, волна по полкам, искры по касанию */
+const moon=document.createElement('div');moon.id='moon';document.body.append(moon);
+for(let k=0;k<6;k++){const b=document.createElement('span');b.className='balloon';b.style.cssText=`left:${[3,14,26,72,84,93][k]}%;background:radial-gradient(circle at 32% 28%,#fff9,${['#ff7fa8','#9fb4ff','#ffd66b','#8fe3c4','#d69cff','#ff9e7a'][k]} 45%);animation-duration:${13+k*2}s;animation-delay:${-k*3.7}s`;document.body.append(b)}
+setInterval(()=>document.querySelectorAll('.row').forEach((row,r)=>[...row.querySelectorAll('.env')].forEach((e,c)=>setTimeout(()=>e.animate({translate:['0 0','0 -10px','0 0'],filter:['brightness(1)','brightness(1.25)','brightness(1)']},800),c*70+r*150))),6000);
+addEventListener('pointerdown',ev=>{for(let k=0;k<8;k++){const p=document.createElement('i');p.className='spark';p.textContent=k%2?'✨':'💖';p.style.cssText=`left:${ev.clientX}px;top:${ev.clientY}px;--x:${Math.cos(k*.8)*60}px;--y:${Math.sin(k*.8)*60}px`;p.onanimationend=()=>p.remove();document.body.append(p)}});
+/* мелодия Happy Birthday, синтезируется в браузере */
+let ac,master,timer,muted=false;
+const F={g:392,a:440,b:493.9,c:523.3,d:587.3,e:659.3,f:698.5,G:784};
+const song='g.75 g.25 a1 g1 c1 b2 g.75 g.25 a1 g1 d1 c2 g.75 g.25 G1 e1 c1 b1 a1 f.75 f.25 e1 c1 d1 c2';
+const C=[130.8,164.8,196],G=[98,123.5,146.8],Fa=[87.3,110,130.8],bars=[C,G,G,C,C,Fa,C,C],B=.56;
+let echo;
+function tone(f,t,len,vol){
+  const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+len);
+  o.connect(g).connect(master);o.start(t);o.stop(t+len);
+}
+function play(){
+  if(!echo){echo=ac.createDelay();echo.delayTime.value=.28;const fb=ac.createGain();fb.gain.value=.3;master.connect(echo);echo.connect(fb).connect(echo);echo.connect(ac.destination)}
+  const start=ac.currentTime+.1;let t=start;
+  for(const n of song.split(' ')){
+    const len=+n.slice(1)*B,f=F[n[0]];
+    tone(f,t,len+.9,.13);tone(f*2,t,len+.3,.035);tone(f*3,t,.25,.012);t+=len;
+  }
+  bars.forEach((ch,i)=>ch.forEach((f,j)=>tone(f*2,start+(1+i*3+j)*B,1.4,.045)));
+  timer=setTimeout(play,(t-ac.currentTime+2.5)*1000);
+}
+let found=false;
+$('go').onclick=()=>{
+  if(found){muted=!muted;master.gain.value=muted?0:1;$('go').textContent=muted?'Включить музыку':'Выключить музыку';return}
+  found=true;
+  try{ac=new (window.AudioContext||window.webkitAudioContext)();ac.resume();master=ac.createGain();master.connect(ac.destination);play();$('go').textContent='Выключить музыку'}catch(e){$('go').hidden=true}
+  $('hint').textContent='Ищем среди всех писем…';
+  const m=$('mine'),all=[...document.querySelectorAll('.env')];
+  let n=0;
+  const s=setInterval(()=>{
+    all.forEach(e=>e.style.translate='');
+    if(n++<12){all[Math.random()*all.length|0].style.translate='0 -10px';return}
+    clearInterval(s);
+    const box=m.getBoundingClientRect();
+    m.style.transform=`translate(${innerWidth/2-box.left-box.width/2}px,${innerHeight/2-box.top-box.height/2}px) scale(4)`;
+    m.disabled=false;m.classList.add('out');
+    $('hint').textContent='Вот оно! Нажми на письмо.';
+  },180);
+};
+$('mine').onclick=()=>{$('letter').showModal();
+  for(let k=0;k<36;k++){const p=document.createElement('i');p.className='spark';p.textContent=['✨','💖','🌸','⭐'][k%4];p.style.setProperty('--x',Math.cos(k)*(90+k*5)+'px');p.style.setProperty('--y',Math.sin(k)*(90+k*5)+'px');p.onanimationend=()=>p.remove();$('letter').append(p)}for(let i=0;i<40;i++)setTimeout(drop,i*50)};
+</script>
+</body>
+</html>
